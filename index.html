@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Dashboard Layout</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+   
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="grid-container">
+       
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <i class="fas fa-cube logo-icon"></i>
+                <h2>Nexus</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" class="active"><i class="fas fa-home"></i> <span>Dashboard</span></a></li>
+                <li><a href="#"><i class="fas fa-chart-pie"></i> <span>Analytics</span></a></li>
+                <li><a href="#"><i class="fas fa-users"></i> <span>Customers</span></a></li>
+                <li><a href="#"><i class="fas fa-box"></i> <span>Products</span></a></li>
+                <li><a href="#"><i class="fas fa-cog"></i> <span>Settings</span></a></li>
+            </ul>
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                
+                    <img src="https://ui-avatars.com/api/?name=Admin+User&background=6366f1&color=fff&rounded=true" alt="User Avatar">
+                    <div class="user-info">
+                        <h4>Admin User</h4>
+                        <p>admin@nexus.com</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+
+        <div class="main-wrapper">
+       
+            <header class="header">
+                <div class="header-left">
+                    <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+                    <div class="search-bar">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search for anything...">
+                    </div>
+                </div>
+                <div class="header-right">
+                    <button class="icon-btn">
+                        <i class="fas fa-bell"></i>
+                        <span class="badge"></span>
+                    </button>
+                    <button class="icon-btn"><i class="fas fa-envelope"></i></button>
+                </div>
+            </header>
+
+          
+            <main class="main-content">
+                <div class="content-header">
+                    <h2>Overview</h2>
+                    <button class="btn-primary"><i class="fas fa-plus"></i> Generate Report</button>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon blue"><i class="fas fa-dollar-sign"></i></div>
+                        <div class="stat-details">
+                            <p>Total Revenue</p>
+                            <h3>$54,230</h3>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon green"><i class="fas fa-shopping-cart"></i></div>
+                        <div class="stat-details">
+                            <p>Total Orders</p>
+                            <h3>1,254</h3>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon purple"><i class="fas fa-users"></i></div>
+                        <div class="stat-details">
+                            <p>Active Users</p>
+                            <h3>842</h3>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="content-region">
+                    <div class="recent-activity">
+                        <h3>Recent Activity</h3>
+                        <p>Welcome to your newly designed premium responsive dashboard layout! Resize the browser window to see the responsive flexbox layout magic in action.</p>
+                        
+                        <div class="activity-list">
+                            <div class="activity-item">
+                                <div class="activity-dot"></div>
+                                <div class="activity-text">
+                                    <h4>New order #1024</h4>
+                                    <p>2 mins ago</p>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-dot"></div>
+                                <div class="activity-text">
+                                    <h4>Server health check passed</h4>
+                                    <p>1 hour ago</p>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-dot"></div>
+                                <div class="activity-text">
+                                    <h4>New user signup: Emily R.</h4>
+                                    <p>3 hours ago</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <footer class="footer">
+                <p>&copy; 2026 Nexus Dashboard Platform. Crafted with <i class="fas fa-heart" style="color:#ef4444;"></i></p>
+            </footer>
+        </div>
+    </div>
+</body>
+</html>
